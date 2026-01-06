@@ -1,0 +1,11 @@
+{
+  "name": "express-wrapper",
+  "version": "1.0.0",
+  "description": "Express wrapper for API development with TypeScript. Provides a simple and easy to use interface for building APIs.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Takuto Watanabe",
+  "license": "ISC"
+}
